@@ -57,7 +57,7 @@ class AssignSectionToSubtreeListener implements EventSubscriberInterface
         $selectContentIdsQuery = $this->connection->createQueryBuilder();
         $selectContentIdsQuery
             ->select('t.contentobject_id')
-            ->from('ezcontentobject_tree', 't')
+            ->from('ibexa_content_tree', 't')
             ->where(
                 $selectContentIdsQuery->expr()->like(
                     't.path_string',
